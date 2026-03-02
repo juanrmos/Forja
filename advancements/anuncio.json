@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "alexscaves:pure_darkness"
+    },
+    "title": {
+      "text": "La Forja del Tartaro",
+      "color": "dark_red",
+      "bold": true
+    },
+    "description": {
+      "text": "Todos los jugadores han sido convocados a la arena.",
+      "color": "yellow"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "disparador_manual": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "function": "torneo:lobby/bienvenida"
+  }
+}

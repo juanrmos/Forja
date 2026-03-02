@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "function": "torneo:lobby/iniciar_retraso"
+  },
+  "hidden": true
+}

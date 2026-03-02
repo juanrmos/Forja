@@ -1,0 +1,1 @@
+execute as @a at @s run playsound minecraft:entity.wither.spawn master @s ~ ~ ~ 1.0 1.0

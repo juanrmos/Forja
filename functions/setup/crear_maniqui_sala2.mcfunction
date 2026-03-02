@@ -1,0 +1,3 @@
+execute in minecraft:the_nether run kill @e[type=armor_stand,x=2200,y=138,z=-630,dx=0,dy=0,dz=0]
+execute in minecraft:the_nether run summon armor_stand 2200 138 -630 {Tags:["maniqui_sala2"],NoGravity:1b,Invulnerable:1b,ShowArms:1b,ArmorItems:[{id:"minecraft:netherite_boots",Count:1b},{id:"minecraft:netherite_leggings",Count:1b},{id:"minecraft:netherite_chestplate",Count:1b},{id:"minecraft:player_head",Count:1b,tag:{SkullOwner:{Name:""}}}]}
+execute in minecraft:the_nether run data modify entity @e[type=armor_stand,tag=maniqui_sala2,limit=1] ArmorItems[3].tag.SkullOwner.Name set from entity @a[tag=jugador2,limit=1]
