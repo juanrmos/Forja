@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "alexscaves:hood_of_darkness" },
+    "title": { "text": "Forjado", "color": "dark_red", "bold": true },
+    "description": { "text": "El tartaro te observa.", "color": "yellow" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

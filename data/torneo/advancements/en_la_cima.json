@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "chiselsandbits:monocle" },
+    "title": { "text": "En la cima...", "color": "dark_green", "bold": true },
+    "description": { "text": "de mi ganpi.", "color": "gray" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

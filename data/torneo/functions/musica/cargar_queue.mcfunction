@@ -1,0 +1,6 @@
+musync queue fase1_contador
+musync queue fase2_apuestas_vestidor
+musync queue fase2_jefe_tartaro
+musync queue intermision
+musync queue fase3_pvp
+musync queue fase3_campeon_tienda

@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "cataclysm:music_disc_maledictus" },
+    "title": { "text": "Campeon de la Forja", "color": "dark_red", "bold": true },
+    "description": { "text": "El unico, el elegido, el forjado. Esto solo es el inicio del fin.", "color": "yellow" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "alexsmobs:void_worm_eye" },
+    "title": { "text": "El primero de muchos", "color": "red", "bold": true },
+    "description": { "text": "Tal vez esto no sea lo tuyo...", "color": "gray" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {"type": "minecraft:item", "name": "betterarcheology:iron_brush", "weight": 15},
+        {"type": "minecraft:item", "name": "betterarcheology:diamond_brush", "weight": 10},
+        {"type": "minecraft:item", "name": "betterarcheology:artifact_shards", "weight": 15},
+        {"type": "minecraft:item", "name": "betterarcheology:suspicious_red_sand", "weight": 15},
+        {"type": "minecraft:item", "name": "betterarcheology:suspicious_dirt", "weight": 15},
+        {"type": "minecraft:item", "name": "betterarcheology:fossiliferous_dirt", "weight": 15},
+        {"type": "minecraft:item", "name": "betterarcheology:chiseled_bone_block", "weight": 12},
+        {"type": "minecraft:item", "name": "betterarcheology:rotten_log", "weight": 12},
+        {"type": "minecraft:item", "name": "betterarcheology:rotten_planks", "weight": 12},
+        {"type": "minecraft:item", "name": "betterarcheology:cracked_mud_bricks", "weight": 12},
+        {"type": "minecraft:item", "name": "betterarcheology:vase", "weight": 8},
+        {"type": "minecraft:item", "name": "betterarcheology:vase_creeper", "weight": 8},
+        {"type": "minecraft:item", "name": "betterarcheology:vase_green", "weight": 8},
+        {"type": "minecraft:item", "name": "betterarcheology:archeology_table", "weight": 8},
+        {"type": "minecraft:item", "name": "betterarcheology:unidentified_artifact", "weight": 6},
+        {"type": "minecraft:item", "name": "betterarcheology:loot_vase", "weight": 6},
+        {"type": "minecraft:item", "name": "betterarcheology:loot_vase_creeper", "weight": 6},
+        {"type": "minecraft:item", "name": "betterarcheology:loot_vase_green", "weight": 6},
+        {"type": "minecraft:item", "name": "betterarcheology:evoker_trap", "weight": 4},
+        {"type": "minecraft:item", "name": "betterarcheology:bomb", "weight": 4},
+        {"type": "minecraft:item", "name": "betterarcheology:netherite_brush", "weight": 3},
+        {"type": "minecraft:item", "name": "betterarcheology:torrent_totem", "weight": 3},
+        {"type": "minecraft:item", "name": "betterarcheology:soul_totem", "weight": 3},
+        {"type": "minecraft:item", "name": "betterarcheology:growth_totem", "weight": 3},
+        {"type": "minecraft:item", "name": "betterarcheology:radiance_totem", "weight": 2}
+      ]
+    }
+  ]
+}

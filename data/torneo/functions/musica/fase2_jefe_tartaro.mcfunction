@@ -1,0 +1,2 @@
+musync stop
+musync play fase2_jefe_tartaro

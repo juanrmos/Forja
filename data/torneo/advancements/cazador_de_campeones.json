@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "minecraft:golden_sword" },
+    "title": { "text": "Cazador de campeones", "color": "gold", "bold": true },
+    "description": { "text": "Derrotaste a todos los jefes.", "color": "gray" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

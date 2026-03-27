@@ -1,0 +1,17 @@
+scoreboard objectives add ach_forja dummy
+scoreboard objectives add ach_aptrgangr dummy
+scoreboard objectives add ach_ender_golem dummy
+scoreboard objectives add ach_kobolediator dummy
+scoreboard objectives add ach_wadjet dummy
+scoreboard objectives add ach_prowler_watcher dummy
+scoreboard objectives add ach_cazador dummy
+scoreboard objectives add ach_lista0 dummy
+scoreboard objectives add ach_lista1 dummy
+scoreboard objectives add ach_lista2 dummy
+scoreboard objectives add ach_maestro dummy
+scoreboard objectives add ach_campeon dummy
+scoreboard objectives add ach_buen_ojo dummy
+scoreboard objectives add ach_primero dummy
+scoreboard objectives add ach_en_cima dummy
+scoreboard objectives add ach_donante dummy
+scoreboard objectives add ach_forjado dummy

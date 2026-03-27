@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "cataclysm:kobolediator_skull" },
+    "title": { "text": "Un campeon sin gloria", "color": "dark_purple", "bold": true },
+    "description": { "text": "Derrotaste al campeon del origen", "color": "gray" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

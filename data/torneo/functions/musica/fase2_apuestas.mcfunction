@@ -1,0 +1,2 @@
+musync stop
+musync play fase2_apuestas_vestidor

@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "artifacts:superstitious_hat" },
+    "title": { "text": "Buen ojo", "color": "green", "bold": true },
+    "description": { "text": "Ganaste una apuesta! No te emociones mucho", "color": "gray" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

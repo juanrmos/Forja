@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "artifacts:bunny_hoppers" },
+    "title": { "text": "Golpe de suerte", "color": "yellow", "bold": true },
+    "description": { "text": "No te emociones tanto, eh?", "color": "gray" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

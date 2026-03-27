@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "alexsmobs:endolocator" },
+    "title": { "text": "Bajo los cimientos del olvido", "color": "dark_purple", "bold": true },
+    "description": { "text": "Derrotaste al campeon del fin", "color": "gray" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

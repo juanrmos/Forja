@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "mowziesmobs:umvuthana_mask_rage" },
+    "title": { "text": "Ni una pizca de dignidad", "color": "gray", "bold": true },
+    "description": { "text": "Ultimo en todo... Como de costumbre", "color": "gray" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

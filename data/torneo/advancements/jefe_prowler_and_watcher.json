@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "cataclysm:mech_eye" },
+    "title": { "text": "Chambelanes sin quinceañera", "color": "dark_purple", "bold": true },
+    "description": { "text": "Derrotaste a los campeones del tartaro.", "color": "gray" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

@@ -1,0 +1,1 @@
+execute in minecraft:the_nether as @a at @s run playsound minecraft:event.raid.horn master @s

@@ -1,0 +1,12 @@
+{
+  "display": {
+    "icon": { "item": "cataclysm:remnant_skull" },
+    "title": { "text": "Tan toxica como tu ex", "color": "dark_purple", "bold": true },
+    "description": { "text": "Derrotaste a la campeona del origen.", "color": "gray" },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": { "disparador_manual": { "trigger": "minecraft:impossible" } }
+}

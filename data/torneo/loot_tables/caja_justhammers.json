@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {"type": "minecraft:item", "name": "justhammers:stone_hammer", "weight": 15},
+        {"type": "minecraft:item", "name": "justhammers:gold_hammer", "weight": 15},
+        {"type": "minecraft:item", "name": "justhammers:stone_impact_hammer", "weight": 12},
+        {"type": "minecraft:item", "name": "justhammers:gold_impact_hammer", "weight": 12},
+        {"type": "minecraft:item", "name": "justhammers:stone_reinforced_hammer", "weight": 12},
+        {"type": "minecraft:item", "name": "justhammers:gold_reinforced_hammer", "weight": 12},
+        {"type": "minecraft:item", "name": "justhammers:stone_destructor_hammer", "weight": 10},
+        {"type": "minecraft:item", "name": "justhammers:gold_destructor_hammer", "weight": 10},
+        {"type": "minecraft:item", "name": "justhammers:iron_hammer", "weight": 8},
+        {"type": "minecraft:item", "name": "justhammers:diamond_hammer", "weight": 7},
+        {"type": "minecraft:item", "name": "justhammers:iron_impact_hammer", "weight": 7},
+        {"type": "minecraft:item", "name": "justhammers:diamond_impact_hammer", "weight": 6},
+        {"type": "minecraft:item", "name": "justhammers:iron_reinforced_hammer", "weight": 6},
+        {"type": "minecraft:item", "name": "justhammers:diamond_reinforced_hammer", "weight": 5},
+        {"type": "minecraft:item", "name": "justhammers:iron_destructor_hammer", "weight": 5},
+        {"type": "minecraft:item", "name": "justhammers:diamond_destructor_hammer", "weight": 4},
+        {"type": "minecraft:item", "name": "justhammers:impact_core", "weight": 4},
+        {"type": "minecraft:item", "name": "justhammers:reinforced_core", "weight": 3},
+        {"type": "minecraft:item", "name": "justhammers:reinforced_impact_core", "weight": 3},
+        {"type": "minecraft:item", "name": "justhammers:netherite_hammer", "weight": 2},
+        {"type": "minecraft:item", "name": "justhammers:netherite_impact_hammer", "weight": 2},
+        {"type": "minecraft:item", "name": "justhammers:netherite_reinforced_hammer", "weight": 2},
+        {"type": "minecraft:item", "name": "justhammers:netherite_reinforced_impact_hammer", "weight": 2},
+        {"type": "minecraft:item", "name": "justhammers:netherite_destructor_hammer", "weight": 1},
+        {"type": "minecraft:item", "name": "justhammers:destructor_core", "weight": 1}
+      ]
+    }
+  ]
+}

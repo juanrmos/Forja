@@ -1,0 +1,1 @@
+execute in minecraft:the_nether run setblock 2209 141 -632 minecraft:oak_wall_sign[facing=north]{front_text:{messages:['{"text":"TEST","clickEvent":{"action":"run_command","value":"say hola"}}','{"text":""}','{"text":""}','{"text":""}'],color:"black",has_glowing_text:0b}}

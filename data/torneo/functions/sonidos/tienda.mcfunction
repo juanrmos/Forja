@@ -1,0 +1,2 @@
+execute in minecraft:the_nether as @a at @s run playsound minecraft:item.totem.use master @a ~ ~ ~ 1.0 0.6
+execute in minecraft:the_nether as @a at @s run playsound minecraft:block.bell.resonate master @a ~ ~ ~ 1.0 0.8

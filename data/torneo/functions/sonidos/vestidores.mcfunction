@@ -1,0 +1,1 @@
+execute in minecraft:the_nether as @a at @s run playsound minecraft:entity.evoker.prepare_summon master @s
